@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "workspace": { "name": "Proyectos", "root": ".", "policy": "inventory-only", "generatedArtifacts": [] },
+  "projects": [
+    {
+      "id": "example-project",
+      "path": "example-project",
+      "kind": "repository",
+      "owner": "needs-confirmation",
+      "technology": ["Node.js"],
+      "activity": "review",
+      "validation": "Inspect package.json before choosing a command."
+    }
+  ],
+  "managedWorktrees": []
+}

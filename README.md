@@ -89,6 +89,19 @@ ci validates the manifest, verifies the required directory structure from that m
 
 supported top-level config folders are defined in `configs.manifest.json`. add or rename folders there first so the installer, tests, and ci stay in sync.
 
+## Proyectos workspace registry
+
+When this repository is checked out inside a multi-project `Proyectos` directory, the parent workspace can use `projects.manifest.yaml` as a dependency-free YAML 1.2 registry (JSON syntax) and `PROJECTS.md` as its human index. The reusable template is in `templates/projects.manifest.yaml`.
+
+These commands are intentionally read-only:
+
+```bash
+npm run workspace:validate
+npm run workspace:audit
+```
+
+The audit reports repository state, Git-managed worktrees, package validation scripts, and regenerable artefacts. It never moves or deletes files.
+
 ---
 
 ## skills
