@@ -36,3 +36,10 @@ coverage/
 
 # Local package-manager cache
 .npm-cache/
+
+# Claude Code runtime state: ~/.claude lives here (transcripts, history, sessions,
+# scheduled tasks). Only the shared config below is versioned; this repo is public.
+.claude/*
+!.claude/CLAUDE.md
+!.claude/settings.local.json
+!.claude/skills/
